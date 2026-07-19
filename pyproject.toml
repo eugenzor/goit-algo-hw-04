@@ -1,0 +1,12 @@
+[project]
+name = "goit-algo-hw-04"
+version = "0.1.0"
+description = "Навички створення рекурсивних алгоритмів та вміння застосовувати рекурсивні методи при вирішенні задач"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.22",
+]
